@@ -69,11 +69,11 @@ When the run completes, open `Bookings_Report.html` in your browser.
 
 ### Newman running the API collection
 
-![Newman execution]("C:\Users\USER\Documents\API testing\booking newman extra.png")
+![Newman execution]("C:\Users\USER\Documents\API testing\Booking newman summary.png")
 
 ### HTML report file generated
 
-![HTML report generated]("C:\Users\USER\Documents\API testing\booking newman report.png")
+![HTML report generated](""C:\Users\USER\Documents\API testing\Postman Report.png"")
 
 ## 📊 Sample report snapshot
 
